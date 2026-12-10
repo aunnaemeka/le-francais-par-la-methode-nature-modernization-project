@@ -1,0 +1,15 @@
+title: "Le Français par la Méthode Nature"
+description: "An open collaborative project to modernize the French while preserving the pedagogical method."
+url: "https://aunnaemeka.github.io"
+baseurl: "/le-francais-par-la-methode-nature-modernization-project"
+
+theme: minima
+markdown: kramdown
+
+header_pages:
+  - about.md
+  - chapters/index.md
+  - CONTRIBUTING_SITE.md
+
+plugins:
+  - jekyll-seo-tag
