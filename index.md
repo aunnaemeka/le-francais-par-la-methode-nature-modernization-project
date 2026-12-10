@@ -19,8 +19,8 @@ The chapter text will be published here as it is transcribed, reviewed, and mode
 
 ## Take part
 
-- [Read the editorial principles](EDITORIAL_PRINCIPLES)
-- [How to contribute](CONTRIBUTING)
+- [Read the editorial principles]({{ '/editorial-principles/' | relative_url }})
+- [How to contribute]({{ '/contributing/' | relative_url }})
 - [View the source repository](https://github.com/aunnaemeka/le-francais-par-la-methode-nature-modernization-project)
 
 ## Editorial status
