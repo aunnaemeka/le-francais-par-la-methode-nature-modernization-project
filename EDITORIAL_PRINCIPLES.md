@@ -1,3 +1,8 @@
+---
+title: Editorial principles
+permalink: /editorial-principles/
+---
+
 # Editorial principles
 
 ## Purpose
