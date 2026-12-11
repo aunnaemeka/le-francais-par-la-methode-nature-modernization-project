@@ -4,7 +4,7 @@
 
 Modernize the French of *Le Français par la Méthode Nature* without weakening or replacing the teaching method that gives the book its instructional value.
 
-The book is a cumulative course. Each passage builds on language the learner has already encountered. An edit must therefore be judged in relation to the learner's progress through the entire course, not merely as a piece of isolated prose.
+*Le Français par la Méthode Nature* is a cumulative course, that is, each passage builds on language the learner has already encountered. An edit must therefore be judged in relation to the learner's progress through the entire course, not merely as a piece of isolated prose.
 
 ## Governing principles
 
@@ -15,6 +15,15 @@ The book is a cumulative course. Each passage builds on language the learner has
 5. **Preserve the narrative.** Keep the people, events, sequence, and continuity of the original unless a factual or editorial error requires correction.
 6. **Keep instructional material consistent.** When a passage changes, check its associated acquisition aids, word list, exercises, and lectures for anything the change affects.
 7. **Preserve source integrity.** Keep the original transcription separate and unchanged. Make revisions in the modernized manuscript.
+
+## Editorial process
+
+1. Compare the original text with contemporary French.
+2. Identify changes that are genuinely necessary.
+3. Check every proposed change against the meaning and the learner's position in the course.
+4. Review the associated acquisition aids and instructional material for consistency.
+5. Submit focused changes through a pull request.
+6. Merge only changes that meet the editorial principles.
 
 ## Types of edits
 
