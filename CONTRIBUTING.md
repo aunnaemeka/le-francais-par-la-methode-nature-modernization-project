@@ -12,7 +12,7 @@ The purpose of this project is to produce an excellent modernized edition of *Le
 
 1. Fork this repository.
 2. Create a branch for your changes.
-3. Edit the relevant chapter file in `chapters/`.
+3. Edit the relevant chapter file in `modernized/`.
 4. Keep the original transcription unchanged. Make modernization changes in the modernized manuscript.
 5. Keep acquisition aids in their separate chapter file and identify the exact passage each aid explains.
 6. Keep exercises and lectures as sections within the chapter manuscript. Do not create separate folders for them.
