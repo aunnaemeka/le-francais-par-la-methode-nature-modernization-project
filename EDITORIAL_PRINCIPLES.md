@@ -1,38 +1,30 @@
----
-title: Editorial principles
-permalink: /editorial-principles/
----
-
-# Editorial principles
+# Editorial Principles
 
 ## Purpose
 
-Modernize the French of *Le Français par la Méthode Nature* without weakening or replacing its teaching method.
+Modernize the French of *Le Français par la Méthode Nature* without weakening or replacing the teaching method that gives the book its instructional value.
 
-The book should remain a cumulative course. Each passage depends on what the learner has already encountered, so an edit must be judged in relation to the surrounding chapters, not as an isolated piece of prose.
+The book is a cumulative course. Each passage builds on language the learner has already encountered. An edit must therefore be judged in relation to the learner's progress through the entire course, not merely as a piece of isolated prose.
 
 ## Governing principles
 
-1. **Preserve meaning.** Do not alter the facts, actions, relationships, or intended meaning of a passage.
-2. **Preserve pedagogical progression.** Do not introduce vocabulary, grammatical structures, or levels of complexity substantially before the course is ready to teach them.
+1. **Preserve meaning.** Do not alter the facts, actions, relationships, or intended meaning of the original.
+2. **Preserve pedagogical progression.** Do not introduce vocabulary, grammatical structures, or levels of complexity before the course is ready to teach them.
 3. **Use contemporary French.** Replace genuinely dated or unnatural expressions with current, idiomatic French when doing so does not undermine the method.
-4. **Prefer the smallest sufficient change.** Retain wording that remains clear, correct, and natural. Modernization is not rewriting for its own sake.
+4. **Prefer the smallest sufficient change.** Retain wording that remains clear, correct, and natural. Do not rewrite for its own sake.
 5. **Preserve the narrative.** Keep the people, events, sequence, and continuity of the original unless a factual or editorial error requires correction.
-6. **Make consequential edits explainable.** Explain changes that affect vocabulary, grammar, syntax, meaning, or instructional difficulty.
+6. **Keep instructional material consistent.** When a passage changes, check its associated acquisition aids, word list, exercises, and lectures for anything the change affects.
+7. **Preserve source integrity.** Keep the original transcription separate and unchanged. Make revisions in the modernized manuscript.
 
 ## Types of edits
 
 ### Mechanical corrections
 
-Examples: spelling, accents, punctuation, spacing, typography, and obvious transcription errors.
-
-These are generally low-risk, provided they do not change meaning.
+Spelling, accents, punctuation, spacing, typography, and obvious transcription errors. These are generally low-risk, provided they do not change meaning.
 
 ### Linguistic modernization
 
-Examples: replacing obsolete vocabulary, changing an unnatural expression, restructuring a sentence, or updating a grammatical construction.
-
-These require closer review because they can change the difficulty or teaching sequence.
+Replacing obsolete vocabulary, changing an unnatural expression, restructuring a sentence, or updating a grammatical construction. These require closer review because they can change the difficulty or teaching sequence.
 
 ## Review questions
 
@@ -40,8 +32,10 @@ Before accepting a change, ask:
 
 - Does it preserve the original meaning?
 - Would a contemporary French speaker naturally say or write it?
-- Does it use only language the learner can reasonably be expected to know at this point?
-- Does it preserve the progression from earlier chapters?
-- Is the change necessary, or is the original wording already good French?
+- Is the original genuinely dated, awkward, or incorrect, or is the proposed change merely a matter of taste?
+- Could the learner reasonably be expected to understand this language at this point in the course?
+- Does it preserve the progression established in earlier chapters?
+- Do the associated aids and exercises remain accurate and useful?
+- Is this the smallest change that solves the problem?
 
-When in doubt, preserve the original and open a discussion.
+When in doubt, preserve the original wording and discuss the issue before changing it.
