@@ -1,8 +1,6 @@
 # Contributing
 
-Thank you for helping modernize *Le Français par la Méthode Nature*.
-
-The purpose of this project is to make the book's French more current and accessible while preserving the method that gives the book its instructional value.
+The purpose of this project is to produce an excellent modernized edition of *Le Français par la Méthode Nature*. Contributions should improve the text while preserving its meaning and pedagogical progression.
 
 ## Before editing
 
@@ -14,22 +12,23 @@ The purpose of this project is to make the book's French more current and access
 
 1. Fork this repository.
 2. Create a branch for your changes.
-3. Edit the relevant chapter in `chapters/`.
-4. Keep changes focused. Avoid combining unrelated edits across chapters.
-5. Submit a pull request against the `main` branch.
-6. Explain what you changed and why, and identify any effect on vocabulary, grammar, or the order in which ideas are introduced.
+3. Edit the relevant chapter file in `chapters/`.
+4. Keep the original transcription unchanged. Make modernization changes in the modernized manuscript.
+5. Keep acquisition aids in their separate chapter file and identify the exact passage each aid explains.
+6. Keep exercises and lectures as sections within the chapter manuscript. Do not create separate folders for them.
+7. Keep changes focused and submit a pull request against `main`.
 
 ## What to include in a pull request
 
-- Chapter and passage.
+- Chapter and exact passage or section.
 - Original wording.
 - Proposed wording.
 - Reason for the change.
-- Type of change: spelling and typography, vocabulary, grammar, syntax, or clarity.
-- Any possible effect on the teaching sequence.
+- Type of change: transcription, spelling and typography, vocabulary, grammar, syntax, or clarity.
+- Any effect on the teaching sequence or associated acquisition aids.
 
 ## Review
 
-A change is not accepted merely because it sounds more natural. It must also preserve the meaning, level, and pedagogical progression of the original passage.
+A change is not accepted merely because it sounds more natural. It must preserve meaning, suit the learner's level at that point in the course, and remain consistent with the method.
 
-The project maintainer may request revisions, invite discussion, or decline a change. Accepted changes are merged into `main` and published on the project website.
+The maintainer may request revisions, invite discussion, or decline a change. Accepted changes are merged into the modernized manuscript.
